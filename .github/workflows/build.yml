@@ -41,6 +41,13 @@ jobs:
           # ⚠️ 地址每行必须比 IPTV_SOURCES 多缩进 2 个空格；缩进错了整个工作流会直接失效
           # ⚠️ 这里跑在 GitHub 的服务器上，直连就行，不要用 ghproxy 之类的代理
           IPTV_SOURCES: |
+            https://ghproxy.net/raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.txt
+            https://iptv-org.github.io/iptv/countries/hk.m3u
+            https://raw.githubusercontent.com/fleung49/star/refs/heads/main/mit
+            https://live.zbds.top/tv/iptv4.m3u
+            https://raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt
+            https://raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt
+            https://ghproxy.net/raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u
             https://iptv-org.github.io/iptv/countries/cn.m3u
             https://iptv-org.github.io/iptv/languages/zho.m3u
             https://iptv-org.github.io/iptv/countries/tw.m3u
