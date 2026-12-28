@@ -1,6 +1,6 @@
 #EXTM3U
 #EXTENC:UTF-8
-# 全部频道  build: 2026-12-28T02:55:54Z  channels: 13459
+# 全部频道  build: 2026-12-28T03:07:34Z  channels: 13459
 # 仅汇总公开可获取的直播地址，不存储、不转码任何内容；版权归各电视台所有。
 #EXTINF:-1 tvg-id="CCTV-16" tvg-name="CCTV-16" tvg-logo="https://11.112114.xyz/logo/CCTV-16.png" group-title="央视",CCTV-16
 https://zby.130519.xyz/PLTV/11/224/3221226120/index.m3u8
@@ -4427,7 +4427,7 @@ http://home.wwang.pw:35455/itv/1000000002000027731.m3u8?cdn=ystenlive
 #EXTINF:-1 tvg-name="河南卫视" group-title="卫视",河南卫视
 http://223.241.247.214:9901/tsfile/live/0139_1.m3u8
 #EXTINF:-1 tvg-name="河南卫视" group-title="卫视",河南卫视
-http://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=f2b05489322d8a6de284f67490d0a9d0&wsTime=1798437861
+http://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=0175354b1ba92b982fa902b726213d27&wsTime=1798441476
 #EXTINF:-1 tvg-name="河南卫视" group-title="卫视",河南卫视
 http://119.39.9.8:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="河南卫视" group-title="卫视",河南卫视
@@ -6919,8 +6919,6 @@ http://123.112.210.241:4022/rtp/239.3.1.93:4120
 #EXTINF:-1 tvg-id="华数家庭影院" tvg-name="华数家庭影院" tvg-logo="https://11.112114.xyz/logo/华数家庭影院.png" group-title="专题",华数家庭影院
 http://114.254.95.167:4022/rtp/239.3.1.93:4120
 #EXTINF:-1 tvg-id="华数经典电影" tvg-name="华数经典电影" tvg-logo="https://11.112114.xyz/logo/华数经典电影.png" group-title="专题",华数经典电影
-http://123.10.76.192:40000/rtp/225.1.4.175:1233
-#EXTINF:-1 tvg-id="华数经典电影" tvg-name="华数经典电影" tvg-logo="https://11.112114.xyz/logo/华数经典电影.png" group-title="专题",华数经典电影
 http://114.254.36.150:8888/rtp/239.3.1.195:9024
 #EXTINF:-1 tvg-id="华数经典电影" tvg-name="华数经典电影" tvg-logo="https://11.112114.xyz/logo/华数经典电影.png" group-title="专题",华数经典电影
 http://114.254.95.167:4022/rtp/239.3.1.195:9024
@@ -8549,7 +8547,7 @@ http://tvcdn.stream3.hndt.com/tv/65be54a9017e1000af59fb4800000000_transios/playl
 #EXTINF:-1 tvg-name="法治" group-title="专题",法治
 http://tvcdn.stream3.hndt.com/tv/65be54a9017e1000af59fb4800000000_transios/playlist.m3u8?wsSecret=6db5eca759674ddc0493f38f3396a86b&wsTime=1798351445
 #EXTINF:-1 tvg-name="法治频道" group-title="专题",法治频道
-http://tvcdn.stream3.hndt.com/tv/65be54a9017e1000af59fb4800000000_transios/playlist.m3u8?wsSecret=38f9f9d42392a5b21a48d2d27e01920c&wsTime=1798437861
+http://tvcdn.stream3.hndt.com/tv/65be54a9017e1000af59fb4800000000_transios/playlist.m3u8?wsSecret=1e2474bd9b18181ad67032a1ae9c0890&wsTime=1798441476
 #EXTINF:-1 tvg-name="法治天地" group-title="专题",法治天地
 http://204315.xyz:20204/rtp/233.18.204.49:5140
 #EXTINF:-1 tvg-name="法治天地" group-title="专题",法治天地
@@ -9373,7 +9371,7 @@ http://123.161.202.170:9901/tsfile/live/1004_1.m3u8
 #EXTINF:-1 tvg-name="新闻" group-title="专题",新闻
 http://123.7.110.43:9901/tsfile/live/1030_1.m3u8
 #EXTINF:-1 tvg-name="新闻频道" group-title="专题",新闻频道
-http://tvcdn.stream3.hndt.com/tv/65bb6966017e100059b75a8500000000_transios/playlist.m3u8?wsSecret=52ed97638ccca12f74fc4dc0b9a8cecc&wsTime=1798437861
+http://tvcdn.stream3.hndt.com/tv/65bb6966017e100059b75a8500000000_transios/playlist.m3u8?wsSecret=35f1a5ce344732d1ea74a1d58344ec48&wsTime=1798441476
 #EXTINF:-1 tvg-name="星光影视" group-title="专题",星光影视
 http://11.xmyxc.cn/api/php/yy.php?id=353422557
 #EXTINF:-1 tvg-name="徐州新闻综合" group-title="专题",徐州新闻综合
@@ -13571,7 +13569,7 @@ https://mursor.ottiptv.cc/yy/1382745092
 #EXTINF:-1 tvg-name="梨园" group-title="其他",梨园
 https://vdse.bdstatic.com//5787b4fd8574dafb0362d30820022447.mp4?
 #EXTINF:-1 tvg-name="梨园频道" group-title="其他",梨园频道
-https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=c73e89f5ff94c6be90ddf8d41c10ecad&wsTime=1798437861
+https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=f72a922457dd46668ed918d58356952e&wsTime=1798441476
 #EXTINF:-1 tvg-name="李克勤-护花使者" group-title="其他",李克勤-护花使者
 https://vd4.bdstatic.com/mda-qefq61psz4b3ew9n/cae_h264/1715879188114824293/mda-qefq61psz4b3ew9n.mp4
 #EXTINF:-1 tvg-name="李李李蚊香" group-title="其他",李李李蚊香
@@ -14169,7 +14167,7 @@ https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&tx
 #EXTINF:-1 tvg-name="文物宝库" group-title="其他",文物宝库
 https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=54c67756d574da50f1c01f1810c6bf35&wsTime=1798351445
 #EXTINF:-1 tvg-name="文物宝库" group-title="其他",文物宝库
-https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=dd3c4523b179dd86b6e7177677b259d4&wsTime=1798437861
+https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=040e361646fe77d744dfc2ef21dca60e&wsTime=1798441476
 #EXTINF:-1 tvg-name="我和我的父辈" group-title="其他",我和我的父辈
 https://vip.ffzy-play7.com/20230307/17542_0c58cae5/index.m3u8
 #EXTINF:-1 tvg-name="我和我的家乡" group-title="其他",我和我的家乡
@@ -14219,7 +14217,7 @@ https://dxtx.hntv.tv/live/wssj.m3u8?txSecret=c38b4d31ba4c45c6babb5c47132123e3&tx
 #EXTINF:-1 tvg-name="武术" group-title="其他",武术
 https://dxtx.hntv.tv/live/wssj.m3u8?txSecret=c38b4d31ba4c45c6babb5c47132123e3&txTime=7ABB976A&wsSecret=c49ce359b3d85bfd4c4c75ffc046102b&wsTime=1798351445
 #EXTINF:-1 tvg-name="武术频道" group-title="其他",武术频道
-https://dxtx.hntv.tv/live/wssj.m3u8?txSecret=c38b4d31ba4c45c6babb5c47132123e3&txTime=7ABB976A&wsSecret=10123d82ba816e3eea85d16ac547b5b2&wsTime=1798437861
+https://dxtx.hntv.tv/live/wssj.m3u8?txSecret=c38b4d31ba4c45c6babb5c47132123e3&txTime=7ABB976A&wsSecret=05c2922be2e8b9d38805e6eb03b9657c&wsTime=1798441476
 #EXTINF:-1 tvg-name="武术世界" group-title="其他",武术世界
 https://raw.githubusercontent.com/adminouyang/jy/refs/heads/main/migu/migu.js/958475359
 #EXTINF:-1 tvg-name="武侠电视剧" group-title="其他",武侠电视剧
@@ -21179,7 +21177,7 @@ http://118.77.152.185:9901/tsfile/live/0131_1.m3u8
 #EXTINF:-1 tvg-name="电视剧轮播" group-title="其他",电视剧轮播
 http://118.77.152.195:9901/tsfile/live/0131_1.m3u8
 #EXTINF:-1 tvg-name="电视剧频道" group-title="其他",电视剧频道
-http://tvcdn.stream3.hndt.com/tv/65bd329b017e1000648cd2ed00000000_transios/playlist.m3u8?wsSecret=6e788cd580191efd1236a152a520f0dd&wsTime=1798437861
+http://tvcdn.stream3.hndt.com/tv/65bd329b017e1000648cd2ed00000000_transios/playlist.m3u8?wsSecret=b7c5210961e7c23cc25cfab4e0fb0fde&wsTime=1798441476
 #EXTINF:-1 tvg-name="电视指南" group-title="其他",电视指南
 http://111.167.224.156:4022/rtp/225.1.2.167:5002
 #EXTINF:-1 tvg-name="电视指南" group-title="其他",电视指南
@@ -21439,7 +21437,7 @@ http://144.52.160.109:9901/tsfile/live/1056_1.m3u8
 #EXTINF:-1 tvg-name="都市剧场" group-title="其他",都市剧场
 http://223.166.234.114:7777/tsfile/live/1053_1.m3u8
 #EXTINF:-1 tvg-name="都市频道" group-title="其他",都市频道
-http://tvcdn.stream3.hndt.com/tv/65c3fbc5017e1000fde13faa00000000_transios/playlist.m3u8?wsSecret=42a57ec6df1499a1d6bc70c3edb3994e&wsTime=1798437861
+http://tvcdn.stream3.hndt.com/tv/65c3fbc5017e1000fde13faa00000000_transios/playlist.m3u8?wsSecret=161f4fcab7427d7ce74ed7e309a6d4ae&wsTime=1798441476
 #EXTINF:-1 tvg-name="都挺好" group-title="其他",都挺好
 http://11.xmyxc.cn/api/php/yy.php?id=1382736892
 #EXTINF:-1 tvg-name="斗罗大陆" group-title="其他",斗罗大陆
@@ -21773,7 +21771,7 @@ http://123.7.110.43:9901/tsfile/live/0124_1.m3u8
 #EXTINF:-1 tvg-name="公共" group-title="其他",公共
 http://14.204.53.128:9901/tsfile/live/1002_1.m3u8
 #EXTINF:-1 tvg-name="公共频道" group-title="其他",公共频道
-http://tvcdn.stream3.hndt.com/tv/65b93894017e10000ae6b07d00000000_transios/playlist.m3u8?wsSecret=e3ad86921e6de33ab9704ecd1c460295&wsTime=1798437861
+http://tvcdn.stream3.hndt.com/tv/65b93894017e10000ae6b07d00000000_transios/playlist.m3u8?wsSecret=a1ce8c0ffba564a5814a277319156ded&wsTime=1798441476
 #EXTINF:-1 tvg-name="公视" group-title="其他",公视
 mitv://generationnexxxt.com:19806/5bc9388122b840f1abd2ff73c85049a6
 #EXTINF:-1 tvg-name="公视" group-title="其他",公视
@@ -22001,7 +21999,7 @@ http://tvcdn.stream3.hndt.com/tv/647f9277018410008cf925e200000000_transios/playl
 #EXTINF:-1 tvg-name="国学" group-title="其他",国学
 http://114.105.187.147:9901/tsfile/live/1009_1.m3u8
 #EXTINF:-1 tvg-name="国学频道" group-title="其他",国学频道
-http://tvcdn.stream3.hndt.com/tv/647f9277018410008cf925e200000000_transios/playlist.m3u8?wsSecret=6779d828945d08f090efd486d6cbd860&wsTime=1798437861
+http://tvcdn.stream3.hndt.com/tv/647f9277018410008cf925e200000000_transios/playlist.m3u8?wsSecret=ba496fc8d12ae4759dfb7811dcd36aed&wsTime=1798441476
 #EXTINF:-1 tvg-name="国语电影" group-title="其他",国语电影
 http://159.75.85.63:35455/douyu/2436390
 #EXTINF:-1 tvg-name="国语电影" group-title="其他",国语电影
@@ -22163,7 +22161,7 @@ http://tvcdn.stream3.hndt.com/tv/65b8302b017e100019dc540f00000000_transios/playl
 #EXTINF:-1 tvg-name="河南乡村" group-title="其他",河南乡村
 http://tvcdn.stream3.hndt.com/tv/65b8302b017e100019dc540f00000000_transios/playlist.m3u8?wsSecret=e3b7876d36827b68373fd34a3742c9c7&wsTime=1798351445
 #EXTINF:-1 tvg-name="河南乡村频道" group-title="其他",河南乡村频道
-http://tvcdn.stream3.hndt.com/tv/65b8302b017e100019dc540f00000000_transios/playlist.m3u8?wsSecret=06ded7f9e375f3442bc2900274ef6405&wsTime=1798437861
+http://tvcdn.stream3.hndt.com/tv/65b8302b017e100019dc540f00000000_transios/playlist.m3u8?wsSecret=284e2a432e988c1c2bc28cdc1cadd6b2&wsTime=1798441476
 #EXTINF:-1 tvg-name="河南新农村" group-title="其他",河南新农村
 http://115.48.61.41:9901/tsfile/live/1013_1.m3u8
 #EXTINF:-1 tvg-name="河南新农村" group-title="其他",河南新农村
@@ -22340,6 +22338,8 @@ mitv://generationnexxxt.com:19806/177390ae66634acca9be01242a769660
 http://111.22.153.159:35455/itv/2000000004000000014.m3u8?cdn=hnbblive
 #EXTINF:-1 tvg-name="华数电影" group-title="其他",华数电影
 http://118.122.144.115:8888/newlive/live/hls/38/live.m3u8
+#EXTINF:-1 tvg-name="华数经典电影" group-title="其他",华数经典电影
+http://123.10.76.192:40000/rtp/225.1.4.175:1233
 #EXTINF:-1 tvg-name="华数魅力时尚" group-title="其他",华数魅力时尚
 http://222.141.132.249:8888/rtp/225.1.4.205:1253
 #EXTINF:-1 tvg-name="华数魅力时尚" group-title="其他",华数魅力时尚
@@ -22425,7 +22425,7 @@ http://huanqiuzhibo.cn/manifest/douyu.php?id=131977
 #EXTINF:-1 tvg-name="欢腾购物" group-title="其他",欢腾购物
 http://tvcdn.stream3.hndt.com/tv/65ba653b017e1000d4ee41c700000000_transios/playlist.m3u8?wsSecret=94da1c911f565930b87338aeb161ff84&wsTime=1798351445
 #EXTINF:-1 tvg-name="欢腾购物" group-title="其他",欢腾购物
-http://tvcdn.stream3.hndt.com/tv/65ba653b017e1000d4ee41c700000000_transios/playlist.m3u8?wsSecret=6dacd1e325f00f45ad82206010049812&wsTime=1798437861
+http://tvcdn.stream3.hndt.com/tv/65ba653b017e1000d4ee41c700000000_transios/playlist.m3u8?wsSecret=61ba25a3a427d68c50ce64e201062a35&wsTime=1798441476
 #EXTINF:-1 tvg-name="欢笑剧场" group-title="其他",欢笑剧场
 http://home.wwang.pw:35455/itv/5000000002000009455.m3u8?cdn=bestzb
 #EXTINF:-1 tvg-name="欢笑剧场" group-title="其他",欢笑剧场
@@ -23401,7 +23401,7 @@ http://123.161.202.170:9901/tsfile/live/1001_1.m3u8
 #EXTINF:-1 tvg-name="民生" group-title="其他",民生
 http://123.7.110.43:9901/tsfile/live/1027_1.m3u8
 #EXTINF:-1 tvg-name="民生频道" group-title="其他",民生频道
-http://tvcdn.stream3.hndt.com/tv/65bef28a017e10009c49d5f900000000_transios/playlist.m3u8?wsSecret=f18c5511e73ccef2f3cf36f4226c33ac&wsTime=1798437861
+http://tvcdn.stream3.hndt.com/tv/65bef28a017e10009c49d5f900000000_transios/playlist.m3u8?wsSecret=640bcfd80c0c25a3d12aeaea94612169&wsTime=1798441476
 #EXTINF:-1 tvg-name="民視" group-title="其他",民視
 http://211.72.174.95:8115/0.ts
 #EXTINF:-1 tvg-name="民視新聞" group-title="其他",民視新聞

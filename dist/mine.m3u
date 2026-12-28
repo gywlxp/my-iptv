@@ -1,6 +1,6 @@
 #EXTM3U
 #EXTENC:UTF-8
-# 只含你自己的源  build: 2026-12-28T02:55:54Z  channels: 423
+# 只含你自己的源  build: 2026-12-28T03:07:34Z  channels: 422
 # 仅汇总公开可获取的直播地址，不存储、不转码任何内容；版权归各电视台所有。
 #EXTINF:-1 tvg-id="CCTV-16" tvg-name="CCTV-16" tvg-logo="https://11.112114.xyz/logo/CCTV-16.png" group-title="央视",CCTV-16
 https://zby.130519.xyz/PLTV/11/224/3221226120/index.m3u8
@@ -748,8 +748,6 @@ http://124.64.223.62:8686/rtp/239.3.1.93:4120
 http://123.112.210.241:4022/rtp/239.3.1.93:4120
 #EXTINF:-1 tvg-id="华数家庭影院" tvg-name="华数家庭影院" tvg-logo="https://11.112114.xyz/logo/华数家庭影院.png" group-title="专题",华数家庭影院
 http://114.254.95.167:4022/rtp/239.3.1.93:4120
-#EXTINF:-1 tvg-id="华数经典电影" tvg-name="华数经典电影" tvg-logo="https://11.112114.xyz/logo/华数经典电影.png" group-title="专题",华数经典电影
-http://123.10.76.192:40000/rtp/225.1.4.175:1233
 #EXTINF:-1 tvg-id="华数经典电影" tvg-name="华数经典电影" tvg-logo="https://11.112114.xyz/logo/华数经典电影.png" group-title="专题",华数经典电影
 http://114.254.36.150:8888/rtp/239.3.1.195:9024
 #EXTINF:-1 tvg-id="华数经典电影" tvg-name="华数经典电影" tvg-logo="https://11.112114.xyz/logo/华数经典电影.png" group-title="专题",华数经典电影

@@ -2212,7 +2212,7 @@ CHN| 海峡卫视,http://mag.trexlive.me/play/live.php?extension=ts&mac=00:1B:79
 河南卫视,http://121.33.239.242:9901/tsfile/live/0139_1.m3u8
 河南卫视,http://home.wwang.pw:35455/itv/1000000002000027731.m3u8?cdn=ystenlive
 河南卫视,http://223.241.247.214:9901/tsfile/live/0139_1.m3u8
-河南卫视,http://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=f2b05489322d8a6de284f67490d0a9d0&wsTime=1798437861
+河南卫视,http://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=0175354b1ba92b982fa902b726213d27&wsTime=1798441476
 河南卫视,http://119.39.9.8:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=0&authid=0
 河南卫视,http://go.kdsvip.top/ysp/henws
 河南卫视,http://hlsztemgsplive.miguvideo.com:8080/wd-henanwssd-600/index.m3u8?msisdn=20261228100245cb6e4f33ae7545db96369ff3db4170d0&mdspid=&spid=600633&netType=0&sid=5910021585&pid=2028597139&timestamp=20261228100245&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=790187291&ParentNodeID=-99&assertID=5910021585&client_ip=218.28.233.106&SecurityKey=20261228100245&promotionId=&mvid=5900005706&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=e197c725bc32b1ce4ac5b580c3dc8538
@@ -3460,7 +3460,6 @@ CHC影迷电影,http://192.151.150.154/live/chchd.m3u8
 华数家庭影院,http://124.64.223.62:8686/rtp/239.3.1.93:4120
 华数家庭影院,http://123.112.210.241:4022/rtp/239.3.1.93:4120
 华数家庭影院,http://114.254.95.167:4022/rtp/239.3.1.93:4120
-华数经典电影,http://123.10.76.192:40000/rtp/225.1.4.175:1233
 华数经典电影,http://114.254.36.150:8888/rtp/239.3.1.195:9024
 华数经典电影,http://114.254.95.167:4022/rtp/239.3.1.195:9024
 华数经典电影,http://1.203.174.137:8180/rtp/225.1.8.203:9024
@@ -4275,7 +4274,7 @@ TWN| 台视新闻,http://mag.trexlive.me/play/live.php?extension=ts&mac=00:1B:79
 东莞新闻综合,http://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8
 法治,http://tvcdn.stream3.hndt.com/tv/65be54a9017e1000af59fb4800000000_transios/playlist.m3u8?wsSecret=fc35c3ef486f3d65eb19283f45203bbe&wsTime=1798347828
 法治,http://tvcdn.stream3.hndt.com/tv/65be54a9017e1000af59fb4800000000_transios/playlist.m3u8?wsSecret=6db5eca759674ddc0493f38f3396a86b&wsTime=1798351445
-法治频道,http://tvcdn.stream3.hndt.com/tv/65be54a9017e1000af59fb4800000000_transios/playlist.m3u8?wsSecret=38f9f9d42392a5b21a48d2d27e01920c&wsTime=1798437861
+法治频道,http://tvcdn.stream3.hndt.com/tv/65be54a9017e1000af59fb4800000000_transios/playlist.m3u8?wsSecret=1e2474bd9b18181ad67032a1ae9c0890&wsTime=1798441476
 法治天地,http://204315.xyz:20204/rtp/233.18.204.49:5140
 法治天地,http://home.wwang.pw:35455/itv/2000000002000000014.m3u8?cdn=hnbblive
 法治天地,http://223.166.234.114:7777/tsfile/live/1035_1.m3u8
@@ -4687,7 +4686,7 @@ TWN| 台视新闻,http://mag.trexlive.me/play/live.php?extension=ts&mac=00:1B:79
 新闻,http://182.113.7.123:9901/tsfile/live/0109_7.m3u8
 新闻,http://123.161.202.170:9901/tsfile/live/1004_1.m3u8
 新闻,http://123.7.110.43:9901/tsfile/live/1030_1.m3u8
-新闻频道,http://tvcdn.stream3.hndt.com/tv/65bb6966017e100059b75a8500000000_transios/playlist.m3u8?wsSecret=52ed97638ccca12f74fc4dc0b9a8cecc&wsTime=1798437861
+新闻频道,http://tvcdn.stream3.hndt.com/tv/65bb6966017e100059b75a8500000000_transios/playlist.m3u8?wsSecret=35f1a5ce344732d1ea74a1d58344ec48&wsTime=1798441476
 星光影视,http://11.xmyxc.cn/api/php/yy.php?id=353422557
 徐州新闻综合,http://hlsztemgsplive.miguvideo.com:8080/wd_r2/jstv/xzxinwenzonghe/600/index.m3u8?msisdn=2026122708024673e0a46983384ff1986c46fdaf4098ae&mdspid=&spid=699067&netType=0&sid=5500469368&pid=2028597139&timestamp=20261227080246&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=639731747&ParentNodeID=-99&assertID=5500469368&client_ip=218.28.233.106&SecurityKey=20261227080246&promotionId=&mvid=5102012620&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=5aa29205e83d9724e4623d14d811009d
 徐州新闻综合,http://hlsztemgsplive.miguvideo.com:8080/wd_r2/jstv/xzxinwenzonghe/600/index.m3u8?msisdn=20261228080246f01726f84a774b458b0aae7cb427a9d0&mdspid=&spid=699067&netType=0&sid=5500469368&pid=2028597139&timestamp=20261228080246&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=639731747&ParentNodeID=-99&assertID=5500469368&client_ip=218.28.233.106&SecurityKey=20261228080246&promotionId=&mvid=5102012620&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=192aed330d27b53ba79e4082fb738825
@@ -6788,7 +6787,7 @@ VIUTV,http://php.jdshipin.com/TVOD/iptv.php?id=viutv
 离谱！我被自己追杀了,https://lunbo.ottiptv.cc/yy/1382745092
 离谱！我被自己追杀了,https://mursor.ottiptv.cc/yy/1382745092
 梨园,https://vdse.bdstatic.com//5787b4fd8574dafb0362d30820022447.mp4?
-梨园频道,https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=c73e89f5ff94c6be90ddf8d41c10ecad&wsTime=1798437861
+梨园频道,https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=f72a922457dd46668ed918d58356952e&wsTime=1798441476
 李克勤-护花使者,https://vd4.bdstatic.com/mda-qefq61psz4b3ew9n/cae_h264/1715879188114824293/mda-qefq61psz4b3ew9n.mp4
 李李李蚊香,https://mursor.ottiptv.cc/douyu/4786399
 丽姐说电影,https://live.ottiptv.cc/douyu/9437283
@@ -7087,7 +7086,7 @@ VIUTV,http://php.jdshipin.com/TVOD/iptv.php?id=viutv
 文物宝库,https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=3947ddbaebc9f9d86f982cf7fffed7c7&wsTime=1798347828
 文物宝库,https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=cf0ccae24014d4ca0036baeba251fe0b&wsTime=1797354280
 文物宝库,https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=54c67756d574da50f1c01f1810c6bf35&wsTime=1798351445
-文物宝库,https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=dd3c4523b179dd86b6e7177677b259d4&wsTime=1798437861
+文物宝库,https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=040e361646fe77d744dfc2ef21dca60e&wsTime=1798441476
 我和我的父辈,https://vip.ffzy-play7.com/20230307/17542_0c58cae5/index.m3u8
 我和我的家乡,https://vip.ffzy-play1.com/20221018/511_7936e28c/index.m3u8
 我和我的祖国,https://vip.ffzy-play1.com/20221018/512_4544d0ed/index.m3u8
@@ -7112,7 +7111,7 @@ VIUTV,http://php.jdshipin.com/TVOD/iptv.php?id=viutv
 武清综合,https://tvpull.smartwq.cn/wqlive/convergencemedia/playlist.m3u8?ztianjd
 武术,https://dxtx.hntv.tv/live/wssj.m3u8?txSecret=c38b4d31ba4c45c6babb5c47132123e3&txTime=7ABB976A&wsSecret=c302a5db6c35b1ecd2c285aa6ed4f89a&wsTime=1798347828
 武术,https://dxtx.hntv.tv/live/wssj.m3u8?txSecret=c38b4d31ba4c45c6babb5c47132123e3&txTime=7ABB976A&wsSecret=c49ce359b3d85bfd4c4c75ffc046102b&wsTime=1798351445
-武术频道,https://dxtx.hntv.tv/live/wssj.m3u8?txSecret=c38b4d31ba4c45c6babb5c47132123e3&txTime=7ABB976A&wsSecret=10123d82ba816e3eea85d16ac547b5b2&wsTime=1798437861
+武术频道,https://dxtx.hntv.tv/live/wssj.m3u8?txSecret=c38b4d31ba4c45c6babb5c47132123e3&txTime=7ABB976A&wsSecret=05c2922be2e8b9d38805e6eb03b9657c&wsTime=1798441476
 武术世界,https://raw.githubusercontent.com/adminouyang/jy/refs/heads/main/migu/migu.js/958475359
 武侠电视剧,https://live.metshop.top/yy/1459331991
 舞曲视频,https://vd4.bdstatic.com/mda-mkf4g5p5hpevqbx6/sc/cae_h264/1637033781127837401/mda-mkf4g5p5hpevqbx6.mp4
@@ -10592,7 +10591,7 @@ Zhejiang TV (China),http://tv-213424.ifiesta.net/TV-7926745948196/892281004173/2
 电视剧2,http://11.xmyxc.cn/api/php/yy.php?id=1354780649
 电视剧轮播,http://118.77.152.185:9901/tsfile/live/0131_1.m3u8
 电视剧轮播,http://118.77.152.195:9901/tsfile/live/0131_1.m3u8
-电视剧频道,http://tvcdn.stream3.hndt.com/tv/65bd329b017e1000648cd2ed00000000_transios/playlist.m3u8?wsSecret=6e788cd580191efd1236a152a520f0dd&wsTime=1798437861
+电视剧频道,http://tvcdn.stream3.hndt.com/tv/65bd329b017e1000648cd2ed00000000_transios/playlist.m3u8?wsSecret=b7c5210961e7c23cc25cfab4e0fb0fde&wsTime=1798441476
 电视指南,http://111.167.224.156:4022/rtp/225.1.2.167:5002
 电视指南,http://163.177.122.71:9901/tsfile/live/1102_1.m3u8
 电影,http://113.236.17.12:9901/tsfile/live/1104_1.m3u8
@@ -10722,7 +10721,7 @@ Zhejiang TV (China),http://tv-213424.ifiesta.net/TV-7926745948196/892281004173/2
 都市剧场,http://183.66.13.82:60033/tsfile/live/1023_1.m3u8
 都市剧场,http://144.52.160.109:9901/tsfile/live/1056_1.m3u8
 都市剧场,http://223.166.234.114:7777/tsfile/live/1053_1.m3u8
-都市频道,http://tvcdn.stream3.hndt.com/tv/65c3fbc5017e1000fde13faa00000000_transios/playlist.m3u8?wsSecret=42a57ec6df1499a1d6bc70c3edb3994e&wsTime=1798437861
+都市频道,http://tvcdn.stream3.hndt.com/tv/65c3fbc5017e1000fde13faa00000000_transios/playlist.m3u8?wsSecret=161f4fcab7427d7ce74ed7e309a6d4ae&wsTime=1798441476
 都挺好,http://11.xmyxc.cn/api/php/yy.php?id=1382736892
 斗罗大陆,http://live.nctv.top/huya.php?id=11352892
 斗鱼,http://159.75.85.63:35455/douyu/1274132
@@ -10889,7 +10888,7 @@ Zhejiang TV (China),http://tv-213424.ifiesta.net/TV-7926745948196/892281004173/2
 公共,http://119.62.80.45:9901/tsfile/live/0128_1.m3u8
 公共,http://123.7.110.43:9901/tsfile/live/0124_1.m3u8
 公共,http://14.204.53.128:9901/tsfile/live/1002_1.m3u8
-公共频道,http://tvcdn.stream3.hndt.com/tv/65b93894017e10000ae6b07d00000000_transios/playlist.m3u8?wsSecret=e3ad86921e6de33ab9704ecd1c460295&wsTime=1798437861
+公共频道,http://tvcdn.stream3.hndt.com/tv/65b93894017e10000ae6b07d00000000_transios/playlist.m3u8?wsSecret=a1ce8c0ffba564a5814a277319156ded&wsTime=1798441476
 公视,mitv://generationnexxxt.com:19806/5bc9388122b840f1abd2ff73c85049a6
 公视,http://165.1.79.200:9000/live.m3u8?c=83
 公视,http://livetv.skycf.eu.org/live.m3u8?c=8
@@ -11003,7 +11002,7 @@ Zhejiang TV (China),http://tv-213424.ifiesta.net/TV-7926745948196/892281004173/2
 国学,http://198.204.228.26/live/gxpd.m3u8
 国学,http://tvcdn.stream3.hndt.com/tv/647f9277018410008cf925e200000000_transios/playlist.m3u8?wsSecret=908b22a98fbe022f27d3377ace283c6e&wsTime=1798351445
 国学,http://114.105.187.147:9901/tsfile/live/1009_1.m3u8
-国学频道,http://tvcdn.stream3.hndt.com/tv/647f9277018410008cf925e200000000_transios/playlist.m3u8?wsSecret=6779d828945d08f090efd486d6cbd860&wsTime=1798437861
+国学频道,http://tvcdn.stream3.hndt.com/tv/647f9277018410008cf925e200000000_transios/playlist.m3u8?wsSecret=ba496fc8d12ae4759dfb7811dcd36aed&wsTime=1798441476
 国语电影,http://159.75.85.63:35455/douyu/2436390
 国语电影,http://zzy789.xyz/douyu1.php?id=2436390
 哈哈炫动,http://111.22.153.159:35455/itv/5000000011000031123.m3u8?cdn=bestzb
@@ -11084,7 +11083,7 @@ Zhejiang TV (China),http://tv-213424.ifiesta.net/TV-7926745948196/892281004173/2
 河南民生,http://www.lwfz.fun:8800/rtp/239.16.20.165:11650
 河南乡村,http://tvcdn.stream3.hndt.com/tv/65b8302b017e100019dc540f00000000_transios/playlist.m3u8?wsSecret=de127a1af7fd610f69f28608cb79b20f&wsTime=1798347828
 河南乡村,http://tvcdn.stream3.hndt.com/tv/65b8302b017e100019dc540f00000000_transios/playlist.m3u8?wsSecret=e3b7876d36827b68373fd34a3742c9c7&wsTime=1798351445
-河南乡村频道,http://tvcdn.stream3.hndt.com/tv/65b8302b017e100019dc540f00000000_transios/playlist.m3u8?wsSecret=06ded7f9e375f3442bc2900274ef6405&wsTime=1798437861
+河南乡村频道,http://tvcdn.stream3.hndt.com/tv/65b8302b017e100019dc540f00000000_transios/playlist.m3u8?wsSecret=284e2a432e988c1c2bc28cdc1cadd6b2&wsTime=1798441476
 河南新农村,http://115.48.61.41:9901/tsfile/live/1013_1.m3u8
 河南新农村,http://115.48.62.82:9901/tsfile/live/1013_1.m3u8
 河南新农村,http://115.48.60.104:9901/tsfile/live/1013_1.m3u8
@@ -11173,6 +11172,7 @@ Zhejiang TV (China),http://tv-213424.ifiesta.net/TV-7926745948196/892281004173/2
 华视(备),mitv://generationnexxxt.com:19806/177390ae66634acca9be01242a769660
 华数,http://111.22.153.159:35455/itv/2000000004000000014.m3u8?cdn=hnbblive
 华数电影,http://118.122.144.115:8888/newlive/live/hls/38/live.m3u8
+华数经典电影,http://123.10.76.192:40000/rtp/225.1.4.175:1233
 华数魅力时尚,http://222.141.132.249:8888/rtp/225.1.4.205:1253
 华数魅力时尚,http://114.254.36.150:8888/rtp/239.3.1.196:9012
 华数魅力时尚,http://114.254.95.167:4022/rtp/239.3.1.196:9012
@@ -11215,7 +11215,7 @@ Zhejiang TV (China),http://tv-213424.ifiesta.net/TV-7926745948196/892281004173/2
 欢乐颂电视剧,http://159.75.85.63:35455/douyu/3756989
 欢乐综艺,http://huanqiuzhibo.cn/manifest/douyu.php?id=131977
 欢腾购物,http://tvcdn.stream3.hndt.com/tv/65ba653b017e1000d4ee41c700000000_transios/playlist.m3u8?wsSecret=94da1c911f565930b87338aeb161ff84&wsTime=1798351445
-欢腾购物,http://tvcdn.stream3.hndt.com/tv/65ba653b017e1000d4ee41c700000000_transios/playlist.m3u8?wsSecret=6dacd1e325f00f45ad82206010049812&wsTime=1798437861
+欢腾购物,http://tvcdn.stream3.hndt.com/tv/65ba653b017e1000d4ee41c700000000_transios/playlist.m3u8?wsSecret=61ba25a3a427d68c50ce64e201062a35&wsTime=1798441476
 欢笑剧场,http://home.wwang.pw:35455/itv/5000000002000009455.m3u8?cdn=bestzb
 欢笑剧场,http://111.8.242.126:9999/tsfile/live/1040_1.m3u8
 欢笑剧场,http://223.166.234.114:7777/tsfile/live/1054_1.m3u8
@@ -11703,7 +11703,7 @@ Zhejiang TV (China),http://tv-213424.ifiesta.net/TV-7926745948196/892281004173/2
 民生,http://182.113.7.123:9901/tsfile/live/0109_4.m3u8
 民生,http://123.161.202.170:9901/tsfile/live/1001_1.m3u8
 民生,http://123.7.110.43:9901/tsfile/live/1027_1.m3u8
-民生频道,http://tvcdn.stream3.hndt.com/tv/65bef28a017e10009c49d5f900000000_transios/playlist.m3u8?wsSecret=f18c5511e73ccef2f3cf36f4226c33ac&wsTime=1798437861
+民生频道,http://tvcdn.stream3.hndt.com/tv/65bef28a017e10009c49d5f900000000_transios/playlist.m3u8?wsSecret=640bcfd80c0c25a3d12aeaea94612169&wsTime=1798441476
 民視,http://211.72.174.95:8115/0.ts
 民視新聞,http://50.7.38.210:8072/ftvnew_taiwan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 民視新聞台,video://https//m.italkbbtv.com/live/62cc94464725b5305843ae15
